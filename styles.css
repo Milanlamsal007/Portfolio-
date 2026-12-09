@@ -512,7 +512,7 @@ spline-viewer::part(logo) {
 
 .letters-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 30px;
 }
 
@@ -550,6 +550,12 @@ spline-viewer::part(logo) {
 .lc-green:hover {
     border-color: var(--green);
     box-shadow: 0 0 40px var(--green-glow), inset 0 0 60px rgba(57, 255, 20, 0.05);
+}
+
+.lc-purple { border-top: 2px solid var(--purple); }
+.lc-purple:hover {
+    border-color: var(--purple);
+    box-shadow: 0 0 40px var(--purple-glow), inset 0 0 60px rgba(170, 68, 255, 0.05);
 }
 
 .letter-pdf {
